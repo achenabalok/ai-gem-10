@@ -1,0 +1,7 @@
+{
+  "prompt": "Create stunning HD wallpapers showcasing cotton fields in various landscapes and views, highlighting fluffy white bolls and vast expanses, in different terrains and lighting",
+  "style": "landscape photography",
+  "resolution": "4K",
+  "colors": ["white", "green", "brown", "blue", "golden"],
+  "elements": ["cotton fields", "clouds", "sky", "hills", "roads"]
+}
